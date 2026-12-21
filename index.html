@@ -73,8 +73,8 @@
   <script>
     window.O87_TOUR = { steps: [
       { wait: 3800 },                               // the jar drops in and spins into place
-      { click: '#enter', wait: 6500 },              // Shop: the camera flies through the logo and the lid opens
-      { click: '.cat-btn', wait: 4200 },            // first category
+      { wheel: { n: 4, every: 700 }, wait: 5200 },  // scroll: the camera flies through the logo and the lid opens, then the categories appear
+      { click: '.cat-btn[data-cat="face"]', wait: 4200 },   // Face
       { click: '.pill[data-i="1"]', wait: 2600 },   // look at each product
       { click: '.pill[data-i="2"]', wait: 2600 },
       { click: '.pill[data-i="0"]', wait: 1800 },
