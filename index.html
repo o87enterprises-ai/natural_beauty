@@ -68,16 +68,13 @@
     <p class="mol-foot">Illustrative structures</p>
   </div>
 
-  <!-- o87 portfolio tour: lets the portfolio walk through this shop (press Shop, pick a category, see inside, add to bag, checkout).
+  <!-- o87 portfolio tour: lets the portfolio walk through this shop (scroll, pick the first category, see inside, add to bag, checkout).
        It does nothing unless this page is inside the o87 portfolio. -->
   <script>
     window.O87_TOUR = { steps: [
       { wait: 3800 },                               // the jar drops in and spins into place
       { wheel: { n: 4, every: 700 }, wait: 5200 },  // scroll: the camera flies through the logo and the lid opens, then the categories appear
-      { click: '.cat-btn[data-cat="face"]', wait: 4200 },   // Face
-      { click: '.pill[data-i="1"]', wait: 2600 },   // look at each product
-      { click: '.pill[data-i="2"]', wait: 2600 },
-      { click: '.pill[data-i="0"]', wait: 1800 },
+      { click: '.cat-btn[data-cat="face"]', wait: 4200 },   // the first category (Face)
       { click: '#mainCta', wait: 9800 },            // See inside: the molecule view and its ingredient cards
       { click: '#mainCta', wait: 5800 },            // Add to bag: the finale pulls the camera out
       { click: '#checkout', wait: 4200 }            // Checkout (a mock)
